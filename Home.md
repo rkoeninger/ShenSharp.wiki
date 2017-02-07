@@ -1,6 +1,6 @@
-### TODO
+### Notes
 
-  * Lambdas should be applicable to zero args as when they are compiled, they will be Primitives which can be applied, and partially applied, to zero arguments
+  * F# has tail recursion, but it does not use trampolines, so mutually tail recursive calls might not work in Compiled mode, where they will in Interpreted mode. Inconsistent behavior is not good.
 
 ### Position of tail calls in special forms
 
